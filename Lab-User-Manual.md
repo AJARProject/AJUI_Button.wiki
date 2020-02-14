@@ -19,7 +19,7 @@ Once you have obtained the expected graphical representation of your button in t
 
 The Lab will allow you to create as many templates as you wish. It is supplied with a fairly large number of basic templates and covers a wide range of button types. You can duplicate these to make them available and thus serve as a basis for your own templates. 
 
-The application also provides you with several HDI forms (How Do I) presenting the different functionalities of the AJUI Button component.
+The application also provides you with several HDI forms (How Do I) presenting the different functionalities of the **AJUI_Button** component.
 
 
 # The templates
