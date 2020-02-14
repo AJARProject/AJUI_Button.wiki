@@ -25,7 +25,7 @@
 * Théorie
 
   * [Introduction](https://github.com/AJARProject/AJUI_Button/wiki/FR---1.-Introduction)
-  * [Types de bouton](https://github.com/AJARProject/AJUI_Button/wiki/FR---2.-Types-de-button)
+  * [Types de bouton](https://github.com/AJARProject/AJUI_Button/wiki/FR---2.-Types-de-bouton)
   * [États d'un bouton](https://github.com/AJARProject/AJUI_Button/wiki/FR---3.-États-d'un-bouton)
   * [Cycle de vie d'un bouton](https://github.com/AJARProject/AJUI_Button/wiki/FR---4.-Cycle-de-vie-d'un-bouton)
 
