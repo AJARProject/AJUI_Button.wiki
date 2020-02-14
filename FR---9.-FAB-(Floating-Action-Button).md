@@ -55,7 +55,7 @@ Famille des fonctions membres liées à la fonction FAB.
 - **FABAdd** ( $nameBtn { ; $position } ) : Ajoute le nom d’un bouton à la collection. Vous pouvez définir sa position dans liste en deuxième paramètre optionnel sinon il sera ajouté à la fin. Si le nom d’un bouton existe déjà dans la liste, la méthode agira comme une méthode de mise à jour de la position, et ne créera pas de doublon.
 - **FABRemove** ( $nameBtn ) : Retire de la collection le nom du bouton en paramètre.
 - **FABClearCollection** ( ) : Supprime tous les éléments présents dans la collection.
-- **FABIsAnimated** ( $isActivated ) : Active/inactive l’animation
+- **FABIsAnimated** ( { $isActivated } ) : Active/inactive l’animation
 
 <br>
 
