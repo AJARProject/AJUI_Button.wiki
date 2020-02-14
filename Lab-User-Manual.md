@@ -1,12 +1,12 @@
 # Overview
 
-The **AJUI_Button** component is delivered with the "AJUI_ButtonLab" application. This productivity application, provided with its source code on Github, is intended to become your creative and test laboratory for the implementation of the "AJUI_Button" component.
+The **AJUI_Button** component is delivered with the "AJUI_ButtonLab" application. This productivity application, provided with its source code on Github, is intended to become your creative and test laboratory for the implementation of the **AJUI_Button** component.
 
-AJUI_ButtonLab is aimed at facilitating the integration of the "AJUI_Button" component into your application. The three main advantages are:
+AJUI_ButtonLab is aimed at facilitating the integration of the **AJUI_Button** component into your application. The three main advantages are:
 
 1. It shortens the development time required to define your buttons. 
 2. It allows a dynamic visual rendering of your buttons, for each state.
-3. It offers a simple and fast management of your different models that can be imported into your own applications that use the "AJUI Button" component.
+3. It offers a simple and fast management of your different models that can be imported into your own applications that use the **AJUI_Button** component.
 
 The Lab provides you with a graphical interface that exposes all states and properties with a dynamic display of the result.
 
