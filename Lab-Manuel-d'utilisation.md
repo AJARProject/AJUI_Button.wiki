@@ -1,14 +1,14 @@
 # Présentation
 
-Le composant "AJUI_Button" est livré avec l'application "AJUI_ButtonLab". 
+Le composant **AJUI_Button** est livré avec l'application "AJUI_ButtonLab". 
 
-Cette application de productivité, fournie avec son code source sur Github, est destinée à devenir votre laboratoire créatif et de test pour la mise en oeuvre du composant "AJUI_Button".
+Cette application de productivité, fournie avec son code source sur Github, est destinée à devenir votre laboratoire créatif et de test pour la mise en oeuvre du composant **AJUI_Button**.
 
-AJUI_ButtonLab a pour but de faciliter l’intégration du composant "AJUI_Button" dans votre application. Ces trois principaux avantages sont :
+AJUI_ButtonLab a pour but de faciliter l’intégration du composant **AJUI_Button** dans votre application. Ces trois principaux avantages sont :
 
 1. Il raccourcit le temps de développement nécessaire pour définir vos boutons. 
 2. Il permet un rendu visuel dynamique de vos boutons pour chaque état.
-3. Il offre une gestion simple et rapide de vos différents modèles qui pourront être importés dans vos applications utilisant le composant "AJUI Button".
+3. Il offre une gestion simple et rapide de vos différents modèles qui pourront être importés dans vos applications utilisant le composant **AJUI_Button**.
 
 Le Lab vous propose une interface graphique qui expose tous les états et toutes les propriétés avec un affichage dynamique du résultat.
 
@@ -20,12 +20,12 @@ Une fois que vous aurez obtenu la représentation graphique espérée de votre b
 
 Le Lab vous permettra de créer autant de modèles que vous le désirez. Il est fourni avec un nombre de modèles de base assez important et couvrant un large spectre de type de boutons. Vous pourrez dupliquer ceux-ci pour les décliner et ainsi servir de base à vos propres modèles. 
 
-L’application vous met également à disposition plusieurs formulaires HDI (How Do I) vous présentant les différentes fonctionnalités du composant AJUI Button.
+L’application vous met également à disposition plusieurs formulaires HDI (How Do I) vous présentant les différentes fonctionnalités du composant **AJUI_Button**.
 
 
 # Les modèles
 
-Un modèle représente une instance d’AJUI Button. Le Lab permet d’accéder aux différentes propriétés de cette instance et de modifier leurs valeurs. Le composant utilise un système d’exception afin de définir la représentation graphique d’un bouton pour chacun de ses états comme indiqué dans le manuel utilisateur de celui-ci. 
+Un modèle représente une instance **d’AJUI_Button**. Le Lab permet d’accéder aux différentes propriétés de cette instance et de modifier leurs valeurs. Le composant utilise un système d’exception afin de définir la représentation graphique d’un bouton pour chacun de ses états comme indiqué dans le manuel utilisateur de celui-ci. 
 
 Pour pouvoir manipuler ces exceptions, le Lab offre une listbox dynamique contenant les valeurs des propriétés propres à l’état sélectionné. L’utilisateur peut interagir avec la listbox afin de modifier ces valeurs comme il le ferait avec la fenêtre de la liste des propriétés de l’éditeur de formulaire de 4D.
 
