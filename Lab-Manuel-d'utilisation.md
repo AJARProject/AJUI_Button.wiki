@@ -1,10 +1,10 @@
 # Présentation
 
-Le composant **AJUI_Button** est livré avec l'application "AJUI_ButtonLab". 
+Le composant **AJUI_Button** est livré avec l'application **AJUI_ButtonLab**. 
 
 Cette application de productivité, fournie avec son code source sur Github, est destinée à devenir votre laboratoire créatif et de test pour la mise en oeuvre du composant **AJUI_Button**.
 
-AJUI_ButtonLab a pour but de faciliter l’intégration du composant **AJUI_Button** dans votre application. Ces trois principaux avantages sont :
+**AJUI_ButtonLab** a pour but de faciliter l’intégration du composant **AJUI_Button** dans votre application. Ces trois principaux avantages sont :
 
 1. Il raccourcit le temps de développement nécessaire pour définir vos boutons. 
 2. Il permet un rendu visuel dynamique de vos boutons pour chaque état.
