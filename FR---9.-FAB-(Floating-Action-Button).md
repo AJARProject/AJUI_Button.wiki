@@ -1,8 +1,9 @@
 # FAB
 
 <p align="center">
-  <img src="https://github.com/AJARProject/AJUI_Button/blob/master/wikiMedia/btnExFab.png">
+  <img src="https://github.com/AJARProject/AJUI_Button/blob/master/wikiMedia/btnFABinAction.gif">
 </p>
+
 
 Les FAB sont des boutons circulaires flottant au-dessus de l'interface utilisateur d'un formulaire. Ils agissent comme des boutons d'appel à l'action, censés représenter l'action unique que les utilisateurs exécutent le plus sur cet écran particulier. 
 
