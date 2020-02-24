@@ -18,7 +18,7 @@ Fondamentalement, le bouton généré par **AJUI_Button** est une variable objet
   <img src="https://github.com/AJARProject/AJUI_Button/blob/master/wikiMedia/btnObjProp.png">
 </p>
 
-Par rapport à ce point, nous vous mettons à dispositions un modèle prédéfini de cette variable objet de formulaire contenant les propriétés appropriées pour la création d’un AJUI Button. Elle est fournie dans un fichier de librairie d’objet « Button.4dlibrary » (la librairie est fournie en version projet pour la v18).
+Par rapport à ce point, nous vous mettons à dispositions un modèle prédéfini de cette variable objet de formulaire contenant les propriétés appropriées pour la création d’un AJUI Button. il est fourni dans un fichier de librairie d’objet « Button.4dlibrary » (la librairie est fournie en version projet pour la v18).
 
 <p align="center">
   <img src="https://github.com/AJARProject/AJUI_Button/blob/master/wikiMedia/btnLibrary.png">
