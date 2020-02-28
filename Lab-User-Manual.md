@@ -139,6 +139,8 @@ This is to simplify the recovery of images and the template to use them in your 
   <img src="https://github.com/AJARProject/AJUI_Button/blob/master/wikiMedia/lab/labSave.png">
 </p>
 
+You can make a quick save using **option + click (mac)** or **alt + click (window)**, this will pass the confirmation and save the template on its same location.
+
 <br>
 
 ### Delete a Template
