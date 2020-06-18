@@ -1,1 +1,1 @@
-AJUI Button 1.3.0 - Friday, 14 February 2020
+AJUI Button 1.3.2 - Thursday, 18 June 2020
