@@ -133,3 +133,17 @@ Form.btn3.Draw()
 <p align="center">
   <img src="https://github.com/AJARProject/AJUI_Button/blob/master/wikiMedia/btnExResult.png">
 </p>
+
+# AJUI_Button classe
+
+Depuis la V18R3, vous pouvez remplacer l'instance retournée par **New AJUI_Button** par l'appel de la classe Button. Les fonctions de la classe Button utilisent les mêmes noms et les mêmes paramètres que pour les formules obtenable par **New AJUI_Button**. Les valeurs par défaut sont également les mêmes.
+
+La seule différence en terme de code se trouvent lors de la création de l'instance : 
+
+````
+  //avec les formules
+    $myBtn:=new AJUI_Button ()
+
+  //avec la classe
+    $myBtn:= AJUI_Button.new ()
+````
