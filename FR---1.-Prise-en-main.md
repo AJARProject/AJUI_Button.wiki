@@ -11,7 +11,7 @@ Dans cette partie, nous décrivons la suite d’opération à réaliser afin de 
 **AJUI_Button** a besoin d’un objet de type image qui va servir de modèle. Cet objet est fourni avec la librairie [AJUI_Library](https://github.com/AJARProject/AJUI_Library) que vous pouvez ouvrir depuis votre application (/File/Open/Object Library...) et il vous suffira de faire glisser (Drag & Drop) l’objet « Button_object » sur votre formulaire. Dans le cadre de la v18 de 4D, il vous faut utiliser la version projet de la libraire (seulement en mode projet).
 
 <p align="center">
-  <img src="https://github.com/AJARProject/AJUI_Library/blob/master/wikiMedia/AJUI_Library.png">
+  <img src="https://github.com/AJARProject/AJUI_Library/blob/master/wikiMedia/AJUI_Library2.png">
 </p>
 
 Vous pourrez dupliquer cet objet pour créer autant de boutons que nécessaire. Chaque bouton devra avoir un nom spécifique que vous pouvez définir à votre fantaisie. 
