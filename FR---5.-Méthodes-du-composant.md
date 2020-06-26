@@ -5,7 +5,7 @@ Cette méthode retourne une variable objet qui représente une instance d’AJUI
 
 - templateName : Corresponds au nom du dossier contenant le fichier JSON à importer (template). Si le fichier n’est pas trouvé, la méthode retournera une nouvelle instance d’AJUI Button.
 
-```
+```4d
 C_OBJECT($o)
 $o:=New object("templateName";"slideOn")
 Form.btn1:=New AJUI_Button ($o)
@@ -14,7 +14,7 @@ Form.btn1.Name("btn1")
 
 - templatePath (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_Button_Templates/).
 
-```
+```4d
 $template_obj:=New object("templateName";"MyTemplate.json";"templatePath";"C/:/MyTemplates/")
 $myBtn:=New AJUI_Button($template_obj)
 ```
@@ -27,7 +27,7 @@ Cette méthode remplace New AJUI_Button à partir de la V18R3, elle permet de re
 
 - templateName : Corresponds au nom du dossier contenant le fichier JSON à importer (template). Si le fichier n’est pas trouvé, la méthode retournera une nouvelle instance d’AJUI Button.
 
-```
+```4d
 C_OBJECT($o)
 $o:=New object("templateName";"slideOn")
 Form.btn1:=AJUI_Button.new ($o)
@@ -36,7 +36,7 @@ Form.btn1.Name("btn1")
 
 - templatePath (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_Button_Templates/).
 
-```
+```4d
 $template_obj:=New object("templateName";"MyTemplate.json";"templatePath";"C/:/MyTemplates/")
 $myBtn:=AJUI_Button.new ($template_obj)
 ```
@@ -47,7 +47,7 @@ $myBtn:=AJUI_Button.new ($template_obj)
 
 Méthode utilitaire permettant de récupérer l’ensemble des fichiers JSON d’un dossier dans une collection. Vous pouvez passer en paramètre le chemin du dossier contenant les templates. Si ce n’est pas le cas, la méthode cherchera dans chemin par défaut (…/Ressources/AJUI_Button_Templates/).
 
-```
+```4d
 $folder:=Folder(Form.templateLocPref.path_global;fk platform path)
 If($folder.exists)
   $templates_col:=AJUI_Btn_LoadTemplates($folder.platformPath)
