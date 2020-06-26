@@ -1,7 +1,7 @@
 # Phase 1 : initialisation et paramétrage
 La première phase consiste à définir les propriétés du bouton qui va être affiché. Pour cela, le composant offre une méthode « New AJUI_Button » générant un objet de base représentant une définition par défaut. Libre ensuite à l’utilisateur d’utiliser les fonctions membres attachées à l’objet afin de personnaliser ces propriétés à sa guise.
 
-```
+```4d
 Form.btn1:=New AJUI_Button
 Form.btn1.Name("btn1")
 
