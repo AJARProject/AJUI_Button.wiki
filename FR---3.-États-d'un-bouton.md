@@ -53,7 +53,7 @@ En fonction de la constante que vous allez passer à une fonction membre, celle-
 
 Exemple d'affectation d'une couleur au texte du bouton pour chaque état :
 
-```
+```4d
 $Mybtn.FontColor(AJUI_btn_default;"lightblue")
 $Mybtn.FontColor(AJUI_btn_hover;"blue")
 $Mybtn.FontColor(AJUI_btn_active;"darkblue")
