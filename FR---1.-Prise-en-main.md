@@ -30,7 +30,7 @@ Dans la suite du chapitre, quelques exemples sont exposés et nous vous conseill
 
 ### Bouton simple avec texte
 
-```
+```4d
 Case of
   : (Form event code=On Load)
   Form.btn1:=New AJUI_Button
@@ -62,7 +62,7 @@ Form.btn1.Draw()
 
 ### Bouton simple avec image
 
-```
+```4d
 Case of
   : (Form event code=On Load)
   Form.btn2:=New AJUI_Button
@@ -94,7 +94,7 @@ Form.btn2.Draw()
 
 ### Bouton composite
 
-```
+```4d
 Case of
   : (Form event code=On Load)
   Form.btn3:=New AJUI_Button
@@ -140,7 +140,7 @@ Depuis la V18R3, vous pouvez remplacer l'instance retournée par **New AJUI_Butt
 
 La seule différence en terme de code se trouvent lors de la création de l'instance : 
 
-````
+````4d
   //avec les formules
     $myBtn:=new AJUI_Button ()
 
