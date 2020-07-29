@@ -12,7 +12,7 @@ Form.btn1:=New AJUI_Button ($o)
 Form.btn1.Name("btn1")
 ```
 
-- templatePath (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_Button_Templates/).
+- templatePath (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_Button_Templates/). Vous pouvez utiliser "#" pour désigner le dossier de ressources de 4D dans votre chemin.
 
 ```4d
 $template_obj:=New object("templateName";"MyTemplate.json";"templatePath";"C/:/MyTemplates/")
@@ -34,7 +34,7 @@ Form.btn1:=AJUI_Button.new ($o)
 Form.btn1.Name("btn1")
 ```
 
-- templatePath (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_Button_Templates/).
+- templatePath (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_Button_Templates/). Vous pouvez utiliser "#" pour désigner le dossier de ressources de 4D dans votre chemin.
 
 ```4d
 $template_obj:=New object("templateName";"MyTemplate.json";"templatePath";"C/:/MyTemplates/")
