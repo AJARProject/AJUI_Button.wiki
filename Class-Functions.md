@@ -112,7 +112,7 @@ Type of button. Only 2 types are possible :
 
 #### Default value
 
-`rectangle`
+`"rectangle"`
 
 #### Example
 
