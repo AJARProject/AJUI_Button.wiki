@@ -15,6 +15,7 @@
 * Practice
 
   * [Component methods](https://github.com/AJARProject/AJUI_Button/wiki/5.-Component-methods)
+  * [Class Functions](https://github.com/AJARProject/AJUI_Button/wiki/Class-Functions)
   * [DEPRECATED Properties and formulas](https://github.com/AJARProject/AJUI_Button/wiki/DEPRECATED-Properties-and-formulas)
   * [Member functions not related to a property](https://github.com/AJARProject/AJUI_Button/wiki/7.-Member-functions-not-related-to-a-property)
   * [Fab (Floating Action Button)](https://github.com/AJARProject/AJUI_Button/wiki/8.-FAB-(Floating-Action-Button))
