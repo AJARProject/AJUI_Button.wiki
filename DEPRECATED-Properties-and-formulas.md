@@ -1,3 +1,6 @@
+## DEPRACATED
+### The descriptions here are only keep in compatibility if you are not using the AJUI_Button class.
+
 A button has a set of properties that will define its representation and interactions with the host form. In this chapter, we will review the different existing properties accessible by a formula that acts as **Setter** and also as **Getter** if no parameter is passed to them (the parameter corresponding to the state remains mandatory). 
 
 All formulas can be called up at the first level of the object.
