@@ -33,6 +33,14 @@ Colors can be used as defined here [SVG Colors](https://doc.4d.com/4Dv18R4/4D/18
 - [composition](#wiki-composition)
 - [onClick](#wiki-onClick)
 - [onDoubleClick](#wiki-onDoubleClick)
+- [draw](#wiki-draw)
+- [enable](#wiki-enable)
+- [hide](#wiki-hide)
+- [show](#wiki-show)
+- [removePropertyException](#wiki-removePropertyException)
+- [removePropertyExceptions](#wiki-removePropertyExceptions)
+- [resetState](#wiki-resetState)
+- [resetAllStates](#wiki-resetAllStates)
 
 **Button Box**
 
@@ -192,6 +200,151 @@ Callback of the on double click event. Can be a formula or a method name. You ca
 Form.btn.onDoubleClick("btn_onClick")
 Form.btn.onDoubleClick(Formula(on_click))
 Form.btn.onDoubleClick(Formula(ALERT($1.message));New object("message";"hello world"))
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="draw" href="#wiki-draw">•</a>draw
+
+#### Description
+
+Draw the button. It will handle the event for the different states.
+
+#### Example
+
+```
+Form.btn.draw()
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="enable" href="#wiki-enable">•</a>enable
+
+#### Description
+
+Enable or disable the button.
+
+#### Parameter(s)
+
+(boolean) True/False
+
+#### Example
+
+```
+Form.btn.enable(True)
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="hide" href="#wiki-hide">•</a>hide
+
+#### Description
+
+Hide the button
+
+#### Example
+
+```
+Form.btn.hide()
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="show" href="#wiki-show">•</a>show
+
+#### Description
+
+Show the button
+
+#### Example
+
+```
+Form.btn.show()
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="removePropertyException" href="#wiki-removePropertyException">•</a>removePropertyException
+
+#### Description
+
+Remove a property exception for a specific state. For example you can remove the borderColor for the onHover state.
+
+#### Parameter(s)
+
+(text) property to remove
+(text) button state
+
+#### Example
+
+```
+Form.btn.removePropertyException("borderColor";AJUI_Btn_hover)
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="removePropertyExceptions" href="#wiki-removePropertyExceptions">•</a>removePropertyExceptions
+
+#### Description
+
+Remove a property exception for all the states.
+
+#### Parameter(s)
+
+(text) property to remove
+
+#### Example
+
+```
+Form.btn.removePropertyExceptions("borderColor")
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="resetState" href="#wiki-resetState">•</a>resetState
+
+#### Description
+
+Remove all the properties for a specific state. For example you can reset the onHover state to the default.
+
+#### Parameter(s)
+
+(text) button state
+
+#### Example
+
+```
+Form.btn.resetState(AJUI_Btn_hover)
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="resetAllStates" href="#wiki-resetAllStates">•</a>resetAllStates
+
+#### Description
+
+Remove all the properties for all the states.
+
+#### Example
+
+```
+Form.btn.resetAllStates()
 ```
 
 [Back to Top](#wiki-top)
