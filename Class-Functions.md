@@ -83,6 +83,19 @@ Colors can be used as defined here [SVG Colors](https://doc.4d.com/4Dv18R4/4D/18
 - [linkTextToPicture](#wiki-linkTextToPicture)
 - [spaceBetween](#wiki-spaceBetween)
 
+**[FAB (Floating Action Button)](https://github.com/AJARProject/AJUI_Button/wiki/8.-FAB-(Floating-Action-Button))**
+
+- [FAB_main](#wiki-FAB_main)
+- [FAB_add](#wiki-FAB_add)
+- [FAB_position](#wiki-FAB_position)
+- [FAB_angle](#wiki-FAB_angle)
+- [FAB_startAngle](#wiki-FAB_startAngle)
+- [FAB_radius](#wiki-FAB_radius)
+- [FAB_clockwise](#wiki-FAB_clockwise)
+- [FAB_animated](#wiki-FAB_animated)
+- [FAB_remove](#wiki-FAB_remove)
+- [FAB_clearCollection](#wiki-FAB_clearCollection)
+
 ---
 
 ## <a name="name" href="#wiki-name">•</a>name
@@ -1079,3 +1092,219 @@ Form.btn.spaceBetween(AJUI_Btn_default;5)
 ```
 
 [Back to Top](#wiki-top)
+
+---
+
+## <a name="FAB_main" href="#wiki-FAB_main">•</a>FAB_main
+
+#### Description
+
+Define the button as the main FAB button. When defined, the click will alternatively show and hide all the FAB button associated with the `FAB_add` function. Any callbacks defined (OnClick and OnDoubleClick) to this button will be ignored.
+
+#### Parameter(s)
+
+(boolean) True/False
+
+#### Default value
+
+`False`
+
+#### Example
+
+```
+Form.btn.FAB_main(True)
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="FAB_add" href="#wiki-FAB_add">•</a>FAB_add
+
+#### Description
+
+Add a button in the list to be displayed when the main button is clicked.
+
+#### Parameter(s)
+
+(text) button name
+(longint) (optional) position
+
+#### Example
+
+```
+Form.btn.FAB_add("add_btn")
+Form.btn.FAB_add("delete_btn")
+Form.btn.FAB_add("edit_btn";2)
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="FAB_position" href="#wiki-FAB_position">•</a>FAB_position
+
+#### Description
+
+Define the position of the main button :
+ - top-left
+ - top (top-center)
+ - top-right
+ - left (left-center)
+ - center
+ - right (right-center)
+ - bottom-left
+ - bottom (bottom-center)
+ - bottom-right
+
+It will update the value for `angle` and `startAngle`.
+
+#### Parameter(s)
+
+(text) position
+
+#### Example
+
+```
+Form.btn.FAB_position("center")
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="FAB_angle" href="#wiki-FAB_angle">•</a>FAB_angle
+
+#### Description
+
+Define the angle (in degrees) where the buttons will be displayed.
+
+#### Parameter(s)
+
+(longint) angle
+
+#### Example
+
+```
+Form.btn.FAB_angle(90)
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="FAB_startAngle" href="#wiki-FAB_startAngle">•</a>FAB_startAngle
+
+#### Description
+
+Define the angle (in degrees) where the buttons will start to be displayed.
+
+#### Parameter(s)
+
+(longint) angle
+
+#### Example
+
+```
+Form.btn.FAB_startAngle(180)
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="FAB_radius" href="#wiki-FAB_radius">•</a>FAB_radius
+
+#### Description
+
+Radius between the main button and the displayed buttons.
+
+#### Parameter(s)
+
+(longint) radius
+
+#### Example
+
+```
+Form.btn.FAB_radius(80)
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="FAB_clockwise" href="#wiki-FAB_clockwise">•</a>FAB_clockwise
+
+#### Description
+
+Define the direction to display the fab buttons.
+
+#### Parameter(s)
+
+(boolean) True/False
+
+#### Example
+
+```
+Form.btn.FAB_clockwise(False)
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="FAB_animated" href="#wiki-FAB_animated">•</a>FAB_animated
+
+#### Description
+
+Animate the button upon display.
+
+#### Parameter(s)
+
+(boolean) True/False
+
+#### Example
+
+```
+Form.btn.FAB_animated(True)
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="FAB_remove" href="#wiki-FAB_remove">•</a>FAB_remove
+
+#### Description
+
+Remove a button.
+
+#### Parameter(s)
+
+(text) button name
+
+#### Example
+
+```
+Form.btn.FAB_remove("delete_btn")
+```
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="FAB_clearCollection" href="#wiki-FAB_clearCollection">•</a>FAB_clearCollection
+
+#### Description
+
+Remove all the buttons.
+
+#### Example
+
+```
+Form.btn.FAB_clearCollection()
+```
+
+[Back to Top](#wiki-top)
+
+---
