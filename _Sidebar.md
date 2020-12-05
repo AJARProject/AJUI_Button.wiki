@@ -22,27 +22,3 @@
 
 * Lab
   * [User Manual](https://github.com/AJARProject/AJUI_Button/wiki/Lab-User-Manual)
-
-
-**Manuel d'utilisation** :fr:
-
-* Introduction
-
-  * [Introduction](https://github.com/AJARProject/AJUI_Button/wiki/FR---0.-Introduction)
-  * [Prise en main](https://github.com/AJARProject/AJUI_Button/wiki/FR---1.-Prise-en-main)
-
-* Théorie
-
-  * [Types de bouton](https://github.com/AJARProject/AJUI_Button/wiki/FR---2.-Types-de-bouton)
-  * [États d'un bouton](https://github.com/AJARProject/AJUI_Button/wiki/FR---3.-États-d'un-bouton)
-  * [Cycle de vie d'un bouton](https://github.com/AJARProject/AJUI_Button/wiki/FR---4.-Cycle-de-vie-d'un-bouton)
-
-* Pratique
-
-  * [Méthodes du composant](https://github.com/AJARProject/AJUI_Button/wiki/FR---5.-Méthodes-du-composant)
-  * [Propriétés et formules](https://github.com/AJARProject/AJUI_Button/wiki/FR---6.-Propriétés-et-formules)
-  * [Fonctions membres non liées à une propriété](https://github.com/AJARProject/AJUI_Button/wiki/FR---7.-Fonctions-membres-non-liées-à-une-propriété)
-  * [Fab (Floating Action Button)](https://github.com/AJARProject/AJUI_Button/wiki/FR---8.-FAB-(Floating-Action-Button))
-
-* Lab
-  * [Manuel d'utilisation](https://github.com/AJARProject/AJUI_Button/wiki/Lab-Manuel-d'utilisation)
