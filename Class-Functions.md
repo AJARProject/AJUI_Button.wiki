@@ -4,7 +4,7 @@ It is not recommended to modify the object directly. You must use the class func
 
 ## Button state
 
-Many function require a first parameter which is the button state. This is to know for which button state you would like to change a property. Some constants are given with the components :
+Many function require a first parameter which is the button state. This is to know for which button state you would like to change a property. Some constants are given with the component :
 
 - `AJUI_btn_default` : "default"
 - `AJUI_btn_hover` : "hover"
