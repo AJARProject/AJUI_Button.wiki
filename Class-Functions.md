@@ -677,7 +677,7 @@ Font style.
 #### Parameter(s)
 
 (text) button state
-(text) font style(s). One of those :
+(text) font style(s). Any of those, separated by a `,` :
 
 - Bold
 - Italic
